@@ -1,0 +1,6 @@
+customer_id,name,email,region,purchase_amount,signup_date
+101,John Doe,john@example.com,North,1200.0,2024-01-12
+104,Emily Davis,not_provided@example.com,East,2000.0,2024-04-10
+106,Sarah Wilson,sarah@example.com,West,1800.0,2024-05-01
+107,David Lee,david@example.com,East,2200.0,2024-06-18
+109,Lisa White,lisa@example.com,South,1900.0,2024-07-20
